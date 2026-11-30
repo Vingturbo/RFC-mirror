@@ -5,7 +5,7 @@
                              RFC INDEX
                            -------------
 
-(CREATED ON: 11/29/2026.)
+(CREATED ON: 11/30/2026.)
 
 This file contains citations for all RFCs in numeric order.
 
@@ -42984,6 +42984,10 @@ See the RFC Editor Web page http://www.rfc-editor.org
       Ed., C. Lin, Ed., Z. Zhang, X. Geng, V. Kumar Nagaraj. November
       2026. (Format: HTML, TXT, PDF, XML) (Status: PROPOSED STANDARD)
       (DOI: 10.17487/RFC10083)
+
+10084 Quality of Outcome (QoO). B. I. Teigen Monclair, M. Olden, I.
+      Kunze, Ed.. November 2026. (Format: HTML, TXT, PDF, XML) (Status:
+      INFORMATIONAL) (DOI: 10.17487/RFC10084)
 
 10087 Extensible Provisioning Protocol (EPP) Transport over QUIC. J. Yao,
       H. Li, M. Zhang, D. Keathley, J. Gould. November 2026. (Format:
